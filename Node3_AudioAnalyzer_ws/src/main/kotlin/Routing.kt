@@ -1,7 +1,3 @@
-package com.example
-
-import com.example.model.BufferMessage
-import com.example.model.EntryClass
 import io.ktor.http.HttpStatusCode
 import io.ktor.server.application.*
 import io.ktor.server.freemarker.FreeMarkerContent
@@ -13,8 +9,6 @@ import io.ktor.server.response.respond
 import io.ktor.server.response.respondText
 import io.ktor.websocket.send
 import kotlinx.coroutines.delay
-import kotlinx.coroutines.time.delay
-import java.util.Collections
 import kotlin.time.Duration.Companion.milliseconds
 
 fun Application.configureRouting() {
@@ -29,7 +23,6 @@ fun Application.configureRouting() {
                 )
             )
         }
-
         get("/close") {
             call.respondText("tried close()")
         }

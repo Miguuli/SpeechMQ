@@ -1,4 +1,4 @@
-<#-- @ftlvariable name="entries" type="kotlin.collections.List<com.example.model.BufferMessage>" -->
+<#-- @ftlvariable name="entries" type="kotlin.collections.List<BufferMessage>" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
